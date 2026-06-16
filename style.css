@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color:lightsalmon;
+    margin-top: 50px;
+    padding: 20px;
+  }
+  
+  h1 {
+    display: inline-block;
+    background-color:yellow;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 8px;
+    width : 700px;
+    height: 80px;
+    margin-top: 50px;
+    justify-content: left;
+    align-items: left;
+    font: 300px;
+  }
+  
+  .input-section {
+    margin-top: 20px;
+    height: 50px;
+    padding:10px 20px;
+  }
+  
+  input {
+    padding: 10px;
+    width: 400px;
+    font-size: 24px;
+    height: 20px;
+  }
+  
+  button {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  #taskList {
+    list-style: header;
+    margin-top: auto;
+    margin-left: auto;
+    min-width: 300px;
+    margin-right: auto;
+    width: 500px;
+    padding: 20px;
+    font-size: 20px;
+  }
+  
+  #taskList li {
+    background-color: white;
+    width: 600px;
+    margin: 10px auto;
+    padding: 12px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    display:flex;
+   justify-content: space-between;
+   align-items: center;
+  }
+  .delete-btn {
+    float: right;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    background-color: #e74c3c;
+  }
+  
+  .done-btn {
+    float: right;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    background-color: #2ecc71;
+    margin-right: 5px;
+  }
+  
+  .completed {
+    text-decoration: line-through;
+  }
+  
+  .edit-btn {
+    float: right;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    background-color: #3498db;
+    margin-right: 5px;
+  }
