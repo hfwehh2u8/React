@@ -1,0 +1,121 @@
+
+// =======================
+// 🧠 VARIABLES
+// =======================
+let a = 10;        // can change
+const b = 20;      // cannot change
+
+// =======================
+// 🔢 DATA TYPES
+// =======================
+let str = "hello"; // string
+let num = 10;      // number
+let bool = true;   // boolean
+let arr = [1,2,3]; // array
+let obj = { name: "Tanishq" }; // object
+
+// =======================
+// 🔁 CONDITIONS
+// =======================
+if (a > b) {
+  console.log("A is bigger");
+} else {
+  console.log("B is bigger");
+}
+
+// =======================
+// 🔁 LOOPS
+// =======================
+for (let i = 0; i < 5; i++) {
+  console.log(i);
+}
+
+while (a > 0) {
+  a--;
+}
+
+// =======================
+// 🧩 FUNCTIONS
+// =======================
+function add(x, y) {
+  return x + y;
+}
+
+const multiply = (x, y) => x * y;
+
+// =======================
+// 📦 ARRAYS
+// =======================
+arr.push(4);      // add end
+arr.pop();        // remove end
+arr.shift();      // remove start
+arr.unshift(0);   // add start
+
+arr.length;       // size
+
+// =======================
+// 🔍 ARRAY METHODS
+// =======================
+arr.map(x => x * 2);
+arr.filter(x => x > 2);
+arr.find(x => x === 2);
+
+// =======================
+// 🧠 STRINGS
+// =======================
+str.length;
+str.toUpperCase();
+str.toLowerCase();
+str.slice(0, 3);
+
+// =======================
+// 🧱 OBJECTS
+// =======================
+obj.name;         // dot notation
+obj["name"];      // bracket notation
+
+// =======================
+// 🖱️ DOM (BROWSER JS)
+// =======================
+document.getElementById("id");
+document.querySelector(".class");
+
+// change content
+element.innerText = "Hello";
+element.innerHTML = "<b>Hello</b>";
+element.value = "input value";
+
+// =======================
+// 🎯 EVENTS
+// =======================
+button.addEventListener("click", () => {
+  console.log("clicked");
+});
+
+// =======================
+// 📡 USEFUL BUILT-INS
+// =======================
+console.log("debug");
+typeof a;
+isNaN("5");       // false
+JSON.stringify(obj);
+
+// =======================
+// ⚠️ ERROR HANDLING
+// =======================
+try {
+  riskyCode();
+} catch (err) {
+  console.log(err);
+}
+
+// =======================
+// 🌐 TIMING
+// =======================
+setTimeout(() => {
+  console.log("after 2s");
+}, 2000);
+
+setInterval(() => {
+  console.log("repeats");
+}, 1000);
